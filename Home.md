@@ -20,32 +20,32 @@ Please note, below information is for illustrative purposes only, and was what w
 HifiBerry cards:<br /> https://www.hifiberry.com
 
 [The HifiBerry clone (PiFi Digi+) used for testing:](https://www.aliexpress.com/item/32998739264.html)
-<br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/DIGI_Plus.jpg" width="500">
+<br /> <img src="https://github.com/redlegoman/bash-plexamp-installer/blob/main/DIGI_Plus.jpg" width="500">
 
 [Alternative HifiBerry clone (PiFi DAC+) card:](https://www.aliexpress.com/item/2255800477664436.html)
-<br /> <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/DAC_Plus.jpg" width="230">
+<br /> <img src="https://github.com/redlegoman/bash-plexamp-installer/blob/main/DAC_Plus.jpg" width="230">
 
 More info on the PiFi Digi+ card:<br /> https://www.nielsmayer.com/xwiki/bin/view/Raspberry+Pi/Kodi+Audio+Heaven+With+PiFi+Digi+SPDIF+HAT+and+External+DAC
 
 ## Hardware, PSU
 Power-supply used for minimizing noise from power-grid:<br /> <br />
-<img src="https://github.com/odinb/bash-plexamp-installer/blob/main/ifi_PSU.jpg" width="150">
-<img src="https://github.com/odinb/bash-plexamp-installer/blob/main/pifi_new.jpg" width="150">
+<img src="https://github.com/redlegoman/bash-plexamp-installer/blob/main/ifi_PSU.jpg" width="150">
+<img src="https://github.com/redlegoman/bash-plexamp-installer/blob/main/pifi_new.jpg" width="150">
 <br />
 <br /> https://www.amazon.com/iPower-Noise-Power-Supply-Adapter/dp/B0847SVCKT/130-5090343-5619340
 
 ## Hardware, case
 Case used for fan-less design:<br /> <br />
-[eBay](https://www.ebay.com/itm/353758317044?hash=item525da389f4:g:TDUAAOSwPmhhgz6Y): <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/s-l500.jpg" width="300">
-[Amazon](https://www.amazon.com/Geekworm-Raspberry-Ultra-Thin-Aluminum-Compatible/dp/B07X5Y81C6/): <img src="https://github.com/odinb/bash-plexamp-installer/blob/main/CNC_Heatsink-case.jpg" width="300">
+[eBay](https://www.ebay.com/itm/353758317044?hash=item525da389f4:g:TDUAAOSwPmhhgz6Y): <img src="https://github.com/redlegoman/bash-plexamp-installer/blob/main/s-l500.jpg" width="300">
+[Amazon](https://www.amazon.com/Geekworm-Raspberry-Ultra-Thin-Aluminum-Compatible/dp/B07X5Y81C6/): <img src="https://github.com/redlegoman/bash-plexamp-installer/blob/main/CNC_Heatsink-case.jpg" width="300">
 <br />
 
 With additional HAT-cover:<br /> https://www.amazon.com/Raspberry-Universal-Protective-Geekworm-Enclosure/dp/B074T7D1V5<br />
-<img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Plexamp-HAT.jpg" width="300">
+<img src="https://github.com/redlegoman/bash-plexamp-installer/blob/main/Plexamp-HAT.jpg" width="300">
 <br />
 
 With additional HAT-cover and doorstep to stop it from moving around/slide off:<br /> https://www.amazon.com/gp/product/B01MFEC211<br />
-<img src="https://github.com/odinb/bash-plexamp-installer/blob/main/Plexamp-HAT2.jpg" width="300">
+<img src="https://github.com/redlegoman/bash-plexamp-installer/blob/main/Plexamp-HAT2.jpg" width="300">
 
 ## Infrared-sensor
 Optional, not part of script:<br />
@@ -59,7 +59,7 @@ To enable: in /boot/config.txt, for Jesse and newer, add:<br />
 
 Please remember, GPIO-number is not same as PIN-number, see image below.
 
-<img src="https://raw.githubusercontent.com/odinb/bash-plexamp-installer/main/GPIO.png" width="800">
+<img src="https://raw.githubusercontent.com/redlegoman/bash-plexamp-installer/main/GPIO.png" width="800">
 
 ## Burning the image, and running the setup script.
 See instructions here:<br />
